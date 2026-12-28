@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/.gitattributes
+!/*.md
+!/access_test.py
+!/provision.sh
+!/verify.sh
