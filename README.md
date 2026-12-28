@@ -2,7 +2,9 @@
 
 **Can a user open the team handbook after approval, and does access end when approval is withdrawn?** This lab tests that sequence with real SMB sessions against a Samba Active Directory domain controller.
 
-[Access ticket and results](TICKET.md) · [Python access test](access_test.py) · [Directory checks](verify.sh) · [Provisioning script](provision.sh)
+**[Control review and open risks](REVIEW.md)** · [Access ticket](TICKET.md) · [Python access test](access_test.py) · [Directory checks](verify.sh) · [Provisioning script](provision.sh)
+
+Two boots, six read attempts. All six matched the expected result. The test checks new connections only. [See the evidence](EVIDENCE.md).
 
 | Component | Lab configuration |
 | --- | --- |
