@@ -1,6 +1,6 @@
 # Access control review · Team handbook
 
-**Decision** — The lab enforced group membership for new connections in both test runs. Keep the group rule. Leave the question of existing sessions open until a separate test measures when access ends.
+**Decision** — Keep the group rule for new connections. The [December 31 follow-up](RETEST.md) showed a connected reader could still see new edits at 30 seconds. Keep the revocation finding open until the owner defines an acceptable delay and file services verifies it.
 
 This is a sample system security plan entry and evidence review for a training environment. The request and staff roles are fictional. The test results came from the running lab.
 
@@ -18,7 +18,7 @@ This is a sample system security plan entry and evidence review for a training e
 
 ## Results from two separate boots
 
-Both runs used the same test account, file and VM. Each attempt opened a new connection. The [selected console output](EVIDENCE.md) records the observations.
+The two original runs used the same test account, file and VM. Each attempt opened a new connection. The [selected console output](EVIDENCE.md) records the observations.
 
 | Measure | First boot | Repeat boot | Interpretation |
 | --- | --- | --- | --- |
@@ -34,8 +34,8 @@ Both runs used the same test account, file and VM. Each attempt opened a new con
 | Question | Status | Owner and next evidence |
 | --- | --- | --- |
 | Did cleanup leave stale directory references? | Resolved in the lab | Support replaced disposable users with a dedicated test identity. Both post-test checks were clean. See the [incident notes](TICKET.md#troubleshooting-during-the-build). |
-| Can an existing session still read after removal? | Open | Lab operator to compare an already connected session with a new one before claiming immediate revocation. Record removal time and each read result. |
-| Can a reader modify files? | Configuration reviewed, behavior untested | Lab operator to test writing a disposable file and verify the original remains unchanged before claiming write protection was tested. |
+| Can an existing session still read after removal? | Yes, at 30 seconds | [Both runs](RETEST.md) retrieved new bytes. File services needs an agreed cutoff and a test against it. |
+| Could the reader overwrite the disposable copy? | Denied twice | [Both copies stayed unchanged](RETEST.md). Repeat after changing the share or filesystem permissions. |
 | Was the request approved and removed on time? | Simulated | In a real review, obtain the approval record, due date and removal timestamp from the ticket owner. |
 
 ## Guidance for staff

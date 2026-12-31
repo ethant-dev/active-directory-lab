@@ -38,4 +38,8 @@ Directory checks passed
 
 ## Handoff
 
-Read access was granted and withdrawn as requested. The test account was disabled. If a user reports continued access, check whether an existing session is still open, confirm the account in use and review other group memberships before changing permissions.
+Membership was granted and withdrawn as requested. Fresh connections were denied. The [follow-up](RETEST.md) confirmed that the existing connection could still read a new edit at 30 seconds. The test account was disabled after the checks.
+
+**Update for the requester**
+
+> We removed the group membership and verified that a new connection was blocked. An existing connection could still read the handbook in our lab. We’ve asked file services to verify when that access ends before closing the request.

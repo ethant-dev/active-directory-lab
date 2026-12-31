@@ -5,3 +5,4 @@
 !/access_test.py
 !/provision.sh
 !/verify.sh
+!/session_test.py
